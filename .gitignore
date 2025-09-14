@@ -1,0 +1,18 @@
+# godot .gitignore
+
+# Godot-specific
+.import/
+.export/
+.godot/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.exe
+*.apk
+*.pck
+*.zip
+*.tar.gz
+
